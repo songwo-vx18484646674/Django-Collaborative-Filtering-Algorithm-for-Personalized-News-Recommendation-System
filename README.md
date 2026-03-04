@@ -88,4 +88,4 @@ Django开发框架搭建请参考：使用pycharm创建django项目讲解.doc
 ![输入图片说明](image121.png)
 ![输入图片说明](image2321.png)
 
-## 源码获取：[基于Python的协同过滤算法 个性化在线新闻推荐网站系统源码](https://gitee.com/pu2474345497/Python-Collaborative-Filtering-Algorithm-for-Personalized-News-Recommendation-System/blob/master/python%E6%96%B0%E9%97%BB%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E6%BA%90%E7%A0%81.zip)
+## 源码获取（加VX:18484646674,+QQ:2474345497）：[基于Python的协同过滤算法 个性化在线新闻推荐网站系统源码](https://gitee.com/pu2474345497/Python-Collaborative-Filtering-Algorithm-for-Personalized-News-Recommendation-System/blob/master/python%E6%96%B0%E9%97%BB%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E6%BA%90%E7%A0%81.zip)
